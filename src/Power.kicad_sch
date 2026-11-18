@@ -527,196 +527,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPDT"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPDT"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Switch, single pole double throw"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPDT_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 0.254) (xy 1.651 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPDT_1_1"
-				(rectangle
-					(start -3.175 3.81)
-					(end 3.175 -3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:Q_PMOS_GDS"
 			(pin_names
 				(offset 0)
@@ -1355,10 +1165,6 @@
 		(color 0 0 0 0)
 		(uuid "df5992d4-7852-44c7-bae2-7718df71e926")
 	)
-	(no_connect
-		(at 205.74 119.38)
-		(uuid "d4f0a54e-395f-47ff-b059-ae57c445d0fe")
-	)
 	(wire
 		(pts
 			(xy 127 63.5) (xy 127 58.42)
@@ -1611,16 +1417,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 119.38) (xy 200.66 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88cfbb95-49ce-4741-9515-e7f8be6b7ded")
-	)
-	(wire
-		(pts
 			(xy 139.7 50.8) (xy 139.7 53.34)
 		)
 		(stroke
@@ -1759,7 +1555,7 @@
 		)
 		(uuid "fa4b869a-ec6e-4dad-b45a-80ddcc67f8ad")
 	)
-	(label "GATE2"
+	(label "_~{GATE2}"
 		(at 99.06 63.5 180)
 		(effects
 			(font
@@ -1769,17 +1565,7 @@
 		)
 		(uuid "0df55de7-358c-4977-9fad-ef8501ce1403")
 	)
-	(label "GATE2"
-		(at 205.74 93.98 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6e074491-6ac3-4261-9aae-8d26e4644c28")
-	)
-	(label "GATE1"
+	(label "_~{GATE1}"
 		(at 200.66 93.98 90)
 		(effects
 			(font
@@ -1787,9 +1573,19 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7daadf6f-8663-40af-8113-0709bcee28c9")
+		(uuid "1b44ba87-91ba-4da7-9ba8-f90aa8d88218")
 	)
-	(label "GATE1"
+	(label "_~{GATE2}"
+		(at 205.74 93.98 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64f65187-4913-4e73-a0ba-b2322b253f3a")
+	)
+	(label "_~{GATE1}"
 		(at 99.06 127 180)
 		(effects
 			(font
@@ -1832,6 +1628,17 @@
 		)
 		(uuid "ca51258a-a2c8-4f04-b75a-f2778839ab21")
 	)
+	(hierarchical_label "~{PWR_EN}"
+		(shape input)
+		(at 203.2 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f07441f1-6ccd-4bf4-9cd5-24d438cd9e32")
+	)
 	(hierarchical_label "_VM_SENS"
 		(shape output)
 		(at 142.24 127 0)
@@ -1842,91 +1649,6 @@
 			(justify left)
 		)
 		(uuid "f8ea8405-3d66-4f85-9479-8a0cc368e897")
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 203.2 114.3 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "10a54bab-f25e-456d-a52e-6e6e1c45dfc1")
-		(property "Reference" "SW2"
-			(at 208.28 113.0299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SW_SPDT"
-			(at 208.28 115.5699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e7331055-167a-4cd5-a243-946902c44c0a")
-		)
-		(pin "1"
-			(uuid "80768010-bb22-47f2-b9e5-1d7c11713979")
-		)
-		(pin "3"
-			(uuid "649a42c8-b3a2-4271-890e-6d7265dff7d2")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -2650,84 +2372,6 @@
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
 					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 200.66 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8052892f-fda1-4667-9307-acc1479901d9")
-		(property "Reference" "#PWR03"
-			(at 200.66 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 200.66 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c476f2bc-a6d5-46a5-8670-93ce470ab2bc")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
