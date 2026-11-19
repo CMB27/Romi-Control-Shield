@@ -551,6 +551,338 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Project_Symbols:Conn_01x05_Pololu_2990_Inputs"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 7.62 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Pololu_2990_Inputs"
+				(at 7.62 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.pololu.com/product/2990"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DRV8838 Single Brushed DC Motor Driver Carrier"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_Pololu_2990_Inputs_1_1"
+				(rectangle
+					(start -1.27 2.54)
+					(end 6.35 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~{SLP}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "PH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project_Symbols:Conn_01x05_Pololu_2990_Outputs"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 7.62 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Pololu_2990_Outputs"
+				(at 7.62 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.pololu.com/product/2990"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DRV8838 Single Brushed DC Motor Driver Carrier"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_Pololu_2990_Outputs_1_1"
+				(rectangle
+					(start -1.27 2.54)
+					(end 6.35 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "VM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Project_Symbols:DRV8835"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1285,13 +1617,13 @@
 		(uuid "50c0b12d-0354-4fa7-bf53-d7cddd5bb4c3")
 	)
 	(junction
-		(at 114.3 101.6)
+		(at 53.34 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "690cefdf-01dd-445b-963c-9ad487665cad")
 	)
 	(junction
-		(at 101.6 101.6)
+		(at 40.64 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a74397b-9d09-4976-a2be-3a2a58bc680b")
@@ -1303,7 +1635,7 @@
 		(uuid "93fa86c1-1b12-4620-8b2e-61bff4a8a18c")
 	)
 	(junction
-		(at 165.1 101.6)
+		(at 104.14 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7685cac-05af-4498-9de9-0b71607d1ccf")
@@ -1320,6 +1652,10 @@
 		(color 0 0 0 0)
 		(uuid "eb9f334c-7cdc-432c-9ab5-6c38551fe6bc")
 	)
+	(no_connect
+		(at 116.84 76.2)
+		(uuid "5dadcfc7-c1b6-4198-ab1c-3b81b8b122ba")
+	)
 	(wire
 		(pts
 			(xy 139.7 48.26) (xy 139.7 58.42)
@@ -1332,7 +1668,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 111.76) (xy 167.64 111.76)
+			(xy 96.52 128.27) (xy 106.68 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1342,7 +1678,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 134.62) (xy 139.7 139.7)
+			(xy 78.74 151.13) (xy 78.74 156.21)
 		)
 		(stroke
 			(width 0)
@@ -1362,7 +1698,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 121.92) (xy 121.92 121.92)
+			(xy 38.1 138.43) (xy 60.96 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1382,7 +1718,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 139.7) (xy 101.6 137.16)
+			(xy 40.64 156.21) (xy 40.64 153.67)
 		)
 		(stroke
 			(width 0)
@@ -1392,7 +1728,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 132.08) (xy 119.38 132.08)
+			(xy 57.15 148.59) (xy 58.42 148.59)
 		)
 		(stroke
 			(width 0)
@@ -1402,7 +1738,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 99.06) (xy 101.6 101.6)
+			(xy 40.64 115.57) (xy 40.64 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1412,7 +1748,17 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 132.08) (xy 119.38 127)
+			(xy 187.96 86.36) (xy 190.5 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2752c031-2b41-44de-9fa8-71830fe4a45e")
+	)
+	(wire
+		(pts
+			(xy 58.42 148.59) (xy 58.42 143.51)
 		)
 		(stroke
 			(width 0)
@@ -1442,7 +1788,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 101.6) (xy 114.3 127)
+			(xy 53.34 118.11) (xy 53.34 143.51)
 		)
 		(stroke
 			(width 0)
@@ -1462,7 +1808,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 101.6) (xy 114.3 101.6)
+			(xy 40.64 118.11) (xy 53.34 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1472,7 +1818,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 139.7) (xy 165.1 137.16)
+			(xy 104.14 156.21) (xy 104.14 153.67)
 		)
 		(stroke
 			(width 0)
@@ -1482,7 +1828,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 121.92) (xy 167.64 121.92)
+			(xy 96.52 138.43) (xy 106.68 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1492,7 +1838,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 101.6) (xy 142.24 104.14)
+			(xy 81.28 118.11) (xy 81.28 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1512,7 +1858,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 101.6) (xy 114.3 101.6)
+			(xy 76.2 118.11) (xy 53.34 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1542,7 +1888,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 99.06) (xy 165.1 101.6)
+			(xy 104.14 115.57) (xy 104.14 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1552,7 +1898,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 129.54) (xy 101.6 101.6)
+			(xy 40.64 146.05) (xy 40.64 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1562,7 +1908,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 119.38) (xy 121.92 119.38)
+			(xy 38.1 135.89) (xy 60.96 135.89)
 		)
 		(stroke
 			(width 0)
@@ -1572,7 +1918,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 137.16) (xy 114.3 139.7)
+			(xy 53.34 153.67) (xy 53.34 156.21)
 		)
 		(stroke
 			(width 0)
@@ -1612,6 +1958,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 83.82) (xy 116.84 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c2f1f1a-bcf6-4ed8-beda-450489bf6df4")
+	)
+	(wire
+		(pts
 			(xy 114.3 35.56) (xy 114.3 38.1)
 		)
 		(stroke
@@ -1629,6 +1985,16 @@
 			(type default)
 		)
 		(uuid "90474a7e-7f9d-4f63-9162-cb53f27d7c69")
+	)
+	(wire
+		(pts
+			(xy 111.76 78.74) (xy 116.84 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90da5ff1-f64d-4758-98e1-cc1cc65ff7c3")
 	)
 	(wire
 		(pts
@@ -1652,6 +2018,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 86.36) (xy 190.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f21342-aca5-438d-8597-5dd579fd3c6d")
+	)
+	(wire
+		(pts
 			(xy 139.7 58.42) (xy 154.94 58.42)
 		)
 		(stroke
@@ -1662,7 +2038,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 111.76) (xy 121.92 111.76)
+			(xy 38.1 128.27) (xy 60.96 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1672,7 +2048,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 127) (xy 121.92 127)
+			(xy 58.42 143.51) (xy 60.96 143.51)
 		)
 		(stroke
 			(width 0)
@@ -1682,7 +2058,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 129.54) (xy 165.1 101.6)
+			(xy 104.14 146.05) (xy 104.14 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1692,7 +2068,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 114.3) (xy 167.64 114.3)
+			(xy 96.52 130.81) (xy 106.68 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1702,7 +2078,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 101.6) (xy 137.16 104.14)
+			(xy 76.2 118.11) (xy 76.2 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1722,13 +2098,23 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 119.38) (xy 167.64 119.38)
+			(xy 96.52 135.89) (xy 106.68 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "beb837c2-d2d5-436a-bc05-473f688e54a2")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 114.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c782df08-4dde-445c-a346-795cf4a838f6")
 	)
 	(wire
 		(pts
@@ -1742,7 +2128,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 101.6) (xy 142.24 101.6)
+			(xy 104.14 118.11) (xy 81.28 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1752,13 +2138,43 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 114.3) (xy 121.92 114.3)
+			(xy 114.3 86.36) (xy 116.84 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0adb674-91e8-45b5-9f33-8a3108b503f1")
+	)
+	(wire
+		(pts
+			(xy 114.3 88.9) (xy 114.3 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3a99ff6-d9da-4e09-9d5c-cc056b0b1a2a")
+	)
+	(wire
+		(pts
+			(xy 38.1 130.81) (xy 60.96 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f4e4014f-960d-4e78-b73c-1ec3bcc8683e")
+	)
+	(wire
+		(pts
+			(xy 111.76 81.28) (xy 116.84 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fea1b9c6-b02b-4283-8eb9-14af545f9d5a")
 	)
 	(wire
 		(pts
@@ -1772,7 +2188,7 @@
 	)
 	(hierarchical_label "MR-"
 		(shape output)
-		(at 167.64 121.92 0)
+		(at 106.68 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1783,7 +2199,7 @@
 	)
 	(hierarchical_label "_PWML"
 		(shape input)
-		(at 99.06 114.3 180)
+		(at 111.76 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1794,7 +2210,7 @@
 	)
 	(hierarchical_label "_DIRR"
 		(shape input)
-		(at 99.06 119.38 180)
+		(at 38.1 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1816,7 +2232,7 @@
 	)
 	(hierarchical_label "MR+"
 		(shape output)
-		(at 167.64 119.38 0)
+		(at 106.68 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1838,7 +2254,7 @@
 	)
 	(hierarchical_label "_DIRL"
 		(shape input)
-		(at 99.06 111.76 180)
+		(at 111.76 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1860,7 +2276,7 @@
 	)
 	(hierarchical_label "_PWMR"
 		(shape input)
-		(at 99.06 121.92 180)
+		(at 38.1 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1882,7 +2298,7 @@
 	)
 	(hierarchical_label "ML+"
 		(shape output)
-		(at 167.64 111.76 0)
+		(at 106.68 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1904,7 +2320,7 @@
 	)
 	(hierarchical_label "ML-"
 		(shape output)
-		(at 167.64 114.3 0)
+		(at 106.68 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2030,7 +2446,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.6 139.7 0)
+		(at 40.64 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2041,7 +2457,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e6ffd9f-3827-4ecc-b58c-0a8980530880")
 		(property "Reference" "#PWR011"
-			(at 101.6 146.05 0)
+			(at 40.64 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2052,7 +2468,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 144.78 0)
+			(at 40.64 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2062,7 +2478,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 139.7 0)
+			(at 40.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2073,7 +2489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 139.7 0)
+			(at 40.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2084,7 +2500,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 139.7 0)
+			(at 40.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2108,7 +2524,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 165.1 139.7 0)
+		(at 190.5 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2119,7 +2535,7 @@
 		(fields_autoplaced yes)
 		(uuid "43f87ff3-dc58-423e-b159-69de57f9a24d")
 		(property "Reference" "#PWR010"
-			(at 165.1 146.05 0)
+			(at 190.5 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2130,7 +2546,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.1 144.78 0)
+			(at 190.5 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2140,7 +2556,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 139.7 0)
+			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2151,7 +2567,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 139.7 0)
+			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2162,7 +2578,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 165.1 139.7 0)
+			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2267,8 +2683,164 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 114.3 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66233ad0-5588-40a1-86c6-34e5fed6f7f1")
+		(property "Reference" "#PWR031"
+			(at 114.3 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 114.3 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b44b28dd-91db-47c4-945a-d42c7189649c")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/a42db483-f810-406a-ba9f-f7d870a1c2b5"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 114.3 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77e0117f-f49f-4c01-8550-1791b2487063")
+		(property "Reference" "#PWR014"
+			(at 114.3 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdb6f171-2473-44c4-81bf-0397af4e979f")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/a42db483-f810-406a-ba9f-f7d870a1c2b5"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_3_Bridged12")
-		(at 114.3 132.08 90)
+		(at 53.34 148.59 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2280,7 +2852,7 @@
 		(fields_autoplaced yes)
 		(uuid "8107d723-1f20-439d-82c5-a970724daede")
 		(property "Reference" "JP1"
-			(at 111.76 132.0799 90)
+			(at 50.8 148.5899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2291,7 +2863,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_3_Bridged12"
-			(at 111.76 133.3499 90)
+			(at 50.8 149.8599 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2303,7 +2875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 132.08 0)
+			(at 53.34 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2314,7 +2886,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 132.08 0)
+			(at 68.58 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2325,7 +2897,7 @@
 			)
 		)
 		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
-			(at 127 132.08 0)
+			(at 66.04 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2354,8 +2926,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Project_Symbols:Conn_01x05_Pololu_2990_Outputs")
+		(at 182.88 76.2 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9903b496-a421-40f7-aa8e-8e9c9c4ae786")
+		(property "Reference" "J11"
+			(at 180.34 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Pololu_2990_Outputs"
+			(at 180.34 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+			(at 182.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pololu.com/product/2990"
+			(at 182.88 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DRV8838 Single Brushed DC Motor Driver Carrier"
+			(at 182.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "dd0129a6-7873-4036-87f3-f3915cf18fbf")
+		)
+		(pin "4"
+			(uuid "c5277f20-ce77-4c36-9b9a-14f3267647e7")
+		)
+		(pin "3"
+			(uuid "6326e955-75c3-4857-accd-348b9c84a703")
+		)
+		(pin "2"
+			(uuid "92f9af86-5287-4920-b0a4-148fedbf85a7")
+		)
+		(pin "1"
+			(uuid "dece07d7-2ac7-47cd-9367-e6a81e381f78")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/a42db483-f810-406a-ba9f-f7d870a1c2b5"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 165.1 133.35 0)
+		(at 104.14 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2366,7 +3028,7 @@
 		(fields_autoplaced yes)
 		(uuid "a914e7d5-ddf0-44af-ac6f-3350f03ff08a")
 		(property "Reference" "C2"
-			(at 168.91 132.0799 0)
+			(at 107.95 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2377,7 +3039,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 168.91 134.6199 0)
+			(at 107.95 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2388,7 +3050,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.0652 137.16 0)
+			(at 105.1052 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2399,7 +3061,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 133.35 0)
+			(at 104.14 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2410,7 +3072,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 165.1 133.35 0)
+			(at 104.14 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2436,8 +3098,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Project_Symbols:Conn_01x05_Pololu_2990_Inputs")
+		(at 121.92 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd7a4f8a-c3a5-4d04-89ab-e6dea0a7e43b")
+		(property "Reference" "J10"
+			(at 129.54 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Pololu_2990_Inputs"
+			(at 129.54 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pololu.com/product/2990"
+			(at 121.92 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DRV8838 Single Brushed DC Motor Driver Carrier"
+			(at 121.92 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "2788232a-b519-4bb7-89cf-3fea4705ec80")
+		)
+		(pin "2"
+			(uuid "a6c79a69-a46a-4bcc-8194-b224e45c06d4")
+		)
+		(pin "1"
+			(uuid "f23de401-3db8-4815-b92e-6f3c6c4be4f8")
+		)
+		(pin "4"
+			(uuid "2b70ecc6-d01c-4c9f-8850-c1907855ca92")
+		)
+		(pin "5"
+			(uuid "ce1d83ac-390e-49cc-97a8-b39fe25eae1d")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/a42db483-f810-406a-ba9f-f7d870a1c2b5"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 139.7 139.7 0)
+		(at 78.74 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2448,7 +3201,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1f0f56f-a8eb-4353-ab76-3e8b5cee75d2")
 		(property "Reference" "#PWR07"
-			(at 139.7 146.05 0)
+			(at 78.74 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +3212,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 144.78 0)
+			(at 78.74 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2469,7 +3222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 139.7 0)
+			(at 78.74 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2480,7 +3233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 139.7 0)
+			(at 78.74 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2491,7 +3244,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 139.7 0)
+			(at 78.74 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2593,7 +3346,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 101.6 99.06 0)
+		(at 40.64 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2604,7 +3357,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca1b6d2b-af55-4763-ba24-ea320eb9d0df")
 		(property "Reference" "#PWR09"
-			(at 101.6 102.87 0)
+			(at 40.64 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2615,7 +3368,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 101.6 93.98 0)
+			(at 40.64 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2625,7 +3378,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 99.06 0)
+			(at 40.64 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2636,7 +3389,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 99.06 0)
+			(at 40.64 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2647,7 +3400,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 101.6 99.06 0)
+			(at 40.64 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2671,7 +3424,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 139.7 0)
+		(at 53.34 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2682,7 +3435,7 @@
 		(fields_autoplaced yes)
 		(uuid "e3b2714e-7905-4c8d-8b2c-82fcd09d926e")
 		(property "Reference" "#PWR06"
-			(at 114.3 146.05 0)
+			(at 53.34 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2693,7 +3446,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 144.78 0)
+			(at 53.34 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2703,7 +3456,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 139.7 0)
+			(at 53.34 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2714,7 +3467,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 139.7 0)
+			(at 53.34 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2725,7 +3478,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 139.7 0)
+			(at 53.34 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2749,7 +3502,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 101.6 133.35 0)
+		(at 40.64 149.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2760,7 +3513,7 @@
 		(dnp no)
 		(uuid "e86fa661-976f-4f7b-96d2-e9cd2a4bb171")
 		(property "Reference" "C1"
-			(at 97.79 132.0799 0)
+			(at 36.83 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2771,7 +3524,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 97.79 134.6199 0)
+			(at 36.83 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2782,7 +3535,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.6348 137.16 0)
+			(at 39.6748 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2793,7 +3546,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 133.35 0)
+			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2804,7 +3557,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 101.6 133.35 0)
+			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2831,7 +3584,7 @@
 	)
 	(symbol
 		(lib_id "Project_Symbols:DRV8835")
-		(at 139.7 119.38 0)
+		(at 78.74 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2842,7 +3595,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec3d9335-ccff-42ad-baa0-650b328acefd")
 		(property "Reference" "U1"
-			(at 141.8433 133.35 0)
+			(at 80.8833 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2853,7 +3606,7 @@
 			)
 		)
 		(property "Value" "DRV8835"
-			(at 141.8433 135.89 0)
+			(at 80.8833 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2864,7 +3617,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
-			(at 139.7 147.32 0)
+			(at 78.74 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2875,7 +3628,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8835.pdf"
-			(at 139.7 144.78 0)
+			(at 78.74 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2886,7 +3639,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 119.38 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3114,7 +3867,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 165.1 99.06 0)
+		(at 104.14 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3125,7 +3878,7 @@
 		(fields_autoplaced yes)
 		(uuid "fad07267-045f-4732-8bc0-907c7d69f289")
 		(property "Reference" "#PWR08"
-			(at 165.1 102.87 0)
+			(at 104.14 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3136,7 +3889,7 @@
 			)
 		)
 		(property "Value" "VM"
-			(at 165.1 93.98 0)
+			(at 104.14 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3146,7 +3899,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 99.06 0)
+			(at 104.14 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3157,7 +3910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 99.06 0)
+			(at 104.14 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3168,7 +3921,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 165.1 99.06 0)
+			(at 104.14 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

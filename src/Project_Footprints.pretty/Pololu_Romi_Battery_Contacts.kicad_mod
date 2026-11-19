@@ -1,0 +1,75 @@
+(footprint "Pololu_Romi_Battery_Contacts"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -11.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bc90b509-c046-49dc-ad5d-6c2105c548bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Battery"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8843cd50-4200-481d-b3b0-c7a16f1b98f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.pololu.com/product/3540"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97b742c5-3fab-4b2c-9219-ffcbed301208")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69c0a88e-9f73-48e7-9cdd-6a1b09c13d8a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole oval
+		(at 0 7.25)
+		(size 2.032 6.096)
+		(drill oval 1.016 5.08)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8accb1d1-3cde-4cdf-8fe7-6cb61cc7ad20")
+	)
+	(pad "2" thru_hole oval
+		(at 0 -7.25)
+		(size 2.032 6.096)
+		(drill oval 1.016 5.08)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4adf79b7-d52d-48a8-b6c4-b3baed38c4c4")
+	)
+	(embedded_fonts no)
+)
