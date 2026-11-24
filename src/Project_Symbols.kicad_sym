@@ -2,6 +2,538 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
+	(symbol "Arduino_UNO"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "A"
+			(at 0 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "UNO"
+			(at 0 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Project_Footprints:Arduino_UNO_Virtual"
+			(at 0 -31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Arduino_UNO_1_1"
+			(rectangle
+				(start -21.59 29.21)
+				(end 21.59 -29.21)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -21.59 16.51) (xy -13.97 16.51) (xy -13.97 -6.35) (xy -21.59 -6.35)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -21.59 -8.89) (xy -13.97 -8.89) (xy -13.97 -26.67) (xy -21.59 -26.67)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 21.59 26.67) (xy 13.97 26.67) (xy 13.97 -1.27) (xy 21.59 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 21.59 -3.81) (xy 13.97 -3.81) (xy 13.97 -26.67) (xy 21.59 -26.67)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Conn_01x05_Pololu_2135_Inputs"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 8.89 -7.62 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Pololu_2135_Inputs"
+			(at 8.89 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical"
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pololu.com/product/2135"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DRV8835 Dual Motor Driver Carrier"
+			(at 0 -25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x05_Pololu_2135_Inputs_1_1"
+			(rectangle
+				(start -2.54 2.54)
+				(end 7.62 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -6.35 0 0)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -2.54 0)
+				(length 3.81)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -5.08 0)
+				(length 3.81)
+				(name "BENBL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "BIN2" passive line)
+			)
+			(pin passive line
+				(at -6.35 -7.62 0)
+				(length 3.81)
+				(name "BPHASE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "BIN1" passive line)
+			)
+			(pin passive line
+				(at -6.35 -10.16 0)
+				(length 3.81)
+				(name "AENBL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "AIN2" passive line)
+			)
+			(pin passive line
+				(at -6.35 -12.7 0)
+				(length 3.81)
+				(name "APHASE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "AIN1" passive line)
+			)
+			(pin passive line
+				(at -6.35 -15.24 0)
+				(length 3.81)
+				(name "MODE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Conn_01x05_Pololu_2135_Outputs"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 8.89 -7.62 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Pololu_2135_Outputs"
+			(at 8.89 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical"
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pololu.com/product/2135"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DRV8835 Dual Motor Driver Carrier"
+			(at 0 -25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x05_Pololu_2135_Outputs_1_1"
+			(rectangle
+				(start -2.54 2.54)
+				(end 7.62 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -6.35 0 0)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -2.54 0)
+				(length 3.81)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -5.08 0)
+				(length 3.81)
+				(name "BOUT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -7.62 0)
+				(length 3.81)
+				(name "BOUT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -10.16 0)
+				(length 3.81)
+				(name "AOUT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -12.7 0)
+				(length 3.81)
+				(name "AOUT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -15.24 0)
+				(length 3.81)
+				(name "VM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Conn_01x05_Pololu_2990_Inputs"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9,9 +541,9 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 7.62 -3.81 0)
+			(at 8.89 -5.08 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20,9 +552,10 @@
 			)
 		)
 		(property "Value" "Pololu_2990_Inputs"
-			(at 7.62 -6.35 0)
+			(at 8.89 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -65,8 +598,8 @@
 		)
 		(symbol "Conn_01x05_Pololu_2990_Inputs_1_1"
 			(rectangle
-				(start -1.27 2.54)
-				(end 6.35 -12.7)
+				(start -2.54 2.54)
+				(end 7.62 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -76,9 +609,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -6.35 0 0)
 				(length 3.81)
-				(name "~{SLP}"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -94,9 +627,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -6.35 -2.54 0)
 				(length 3.81)
-				(name "PH"
+				(name "VCC"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -112,9 +645,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -5.08 0)
+				(at -6.35 -5.08 0)
 				(length 3.81)
-				(name "EN"
+				(name "ENABLE"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -130,9 +663,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -7.62 0)
+				(at -6.35 -7.62 0)
 				(length 3.81)
-				(name "VCC"
+				(name "PHASE"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -148,9 +681,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -10.16 0)
+				(at -6.35 -10.16 0)
 				(length 3.81)
-				(name "GND"
+				(name "~{SLEEP}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -175,9 +708,9 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 7.62 -3.81 0)
+			(at 8.89 -5.08 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -186,9 +719,10 @@
 			)
 		)
 		(property "Value" "Pololu_2990_Outputs"
-			(at 7.62 -6.35 0)
+			(at 8.89 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -231,8 +765,8 @@
 		)
 		(symbol "Conn_01x05_Pololu_2990_Outputs_1_1"
 			(rectangle
-				(start -1.27 2.54)
-				(end 6.35 -12.7)
+				(start -2.54 2.54)
+				(end 7.62 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -242,9 +776,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -6.35 0 0)
 				(length 3.81)
-				(name "VM"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -260,9 +794,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -6.35 -2.54 0)
 				(length 3.81)
-				(name "O1"
+				(name "VIN"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -278,9 +812,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -5.08 0)
+				(at -6.35 -5.08 0)
 				(length 3.81)
-				(name "O2"
+				(name "OUT2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -296,9 +830,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -7.62 0)
+				(at -6.35 -7.62 0)
 				(length 3.81)
-				(name "VIN"
+				(name "OUT1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -314,9 +848,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -10.16 0)
+				(at -6.35 -10.16 0)
 				(length 3.81)
-				(name "GND"
+				(name "VM"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -343,10 +877,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J1"
-			(at 7.62 0 0)
+		(property "Reference" "J"
+			(at 7.62 -6.35 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -355,9 +889,10 @@
 			)
 		)
 		(property "Value" "Conn_01x06_UNO_Analog"
-			(at 7.62 -2.54 0)
+			(at 7.62 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -388,7 +923,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06"
-			(at 0 0 0)
+			(at 7.62 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -396,6 +931,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "ki_keywords" "connector"
@@ -422,8 +958,8 @@
 		)
 		(symbol "Conn_01x06_UNO_Analog_1_1"
 			(rectangle
-				(start -1.27 7.62)
-				(end 6.35 -10.16)
+				(start -1.27 2.54)
+				(end 6.35 -15.24)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -433,7 +969,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 5.08 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "A0"
 					(effects
@@ -451,7 +987,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 2.54 0)
+				(at -5.08 -2.54 0)
 				(length 3.81)
 				(name "A1"
 					(effects
@@ -469,7 +1005,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 -5.08 0)
 				(length 3.81)
 				(name "A2"
 					(effects
@@ -487,7 +1023,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -5.08 -7.62 0)
 				(length 3.81)
 				(name "A3"
 					(effects
@@ -505,7 +1041,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -5.08 0)
+				(at -5.08 -10.16 0)
 				(length 3.81)
 				(name "A4"
 					(effects
@@ -523,7 +1059,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -7.62 0)
+				(at -5.08 -12.7 0)
 				(length 3.81)
 				(name "A5"
 					(effects
@@ -552,10 +1088,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J3"
-			(at 7.62 0 0)
+		(property "Reference" "J"
+			(at 7.62 -8.89 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -564,9 +1100,10 @@
 			)
 		)
 		(property "Value" "Conn_01x08_UNO_Digital_1"
-			(at 7.62 -2.54 0)
+			(at 7.62 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -597,7 +1134,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08"
-			(at 0 0 0)
+			(at 7.62 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -605,6 +1142,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "ki_keywords" "connector"
@@ -631,8 +1169,8 @@
 		)
 		(symbol "Conn_01x08_UNO_Digital_1_1_1"
 			(rectangle
-				(start -1.27 10.16)
-				(end 6.35 -12.7)
+				(start -1.27 2.54)
+				(end 6.35 -20.32)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -642,7 +1180,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 7.62 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "RX←0"
 					(effects
@@ -660,7 +1198,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 5.08 0)
+				(at -5.08 -2.54 0)
 				(length 3.81)
 				(name "TX→1"
 					(effects
@@ -678,7 +1216,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 2.54 0)
+				(at -5.08 -5.08 0)
 				(length 3.81)
 				(name "2"
 					(effects
@@ -696,7 +1234,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 -7.62 0)
 				(length 3.81)
 				(name "3"
 					(effects
@@ -714,7 +1252,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -5.08 -10.16 0)
 				(length 3.81)
 				(name "4"
 					(effects
@@ -732,7 +1270,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -5.08 0)
+				(at -5.08 -12.7 0)
 				(length 3.81)
 				(name "5"
 					(effects
@@ -750,7 +1288,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -7.62 0)
+				(at -5.08 -15.24 0)
 				(length 3.81)
 				(name "6"
 					(effects
@@ -768,7 +1306,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -10.16 0)
+				(at -5.08 -17.78 0)
 				(length 3.81)
 				(name "7"
 					(effects
@@ -797,10 +1335,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J2"
-			(at 7.62 0 0)
+		(property "Reference" "J"
+			(at 7.62 -8.89 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -809,9 +1347,10 @@
 			)
 		)
 		(property "Value" "Conn_01x08_UNO_Power"
-			(at 7.62 -2.54 0)
+			(at 7.62 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -842,7 +1381,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08"
-			(at 0 0 0)
+			(at 7.62 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -850,6 +1389,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "ki_keywords" "connector"
@@ -876,8 +1416,8 @@
 		)
 		(symbol "Conn_01x08_UNO_Power_1_1"
 			(rectangle
-				(start -1.27 10.16)
-				(end 6.35 -12.7)
+				(start -1.27 2.54)
+				(end 6.35 -20.32)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -887,7 +1427,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 7.62 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "BOOT"
 					(effects
@@ -905,7 +1445,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 5.08 0)
+				(at -5.08 -2.54 0)
 				(length 3.81)
 				(name "IOREF"
 					(effects
@@ -923,7 +1463,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 2.54 0)
+				(at -5.08 -5.08 0)
 				(length 3.81)
 				(name "RESET"
 					(effects
@@ -941,7 +1481,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 -7.62 0)
 				(length 3.81)
 				(name "3.3V"
 					(effects
@@ -959,7 +1499,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -5.08 -10.16 0)
 				(length 3.81)
 				(name "5V"
 					(effects
@@ -977,7 +1517,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -5.08 0)
+				(at -5.08 -12.7 0)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -995,7 +1535,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -7.62 0)
+				(at -5.08 -15.24 0)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -1013,7 +1553,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -10.16 0)
+				(at -5.08 -17.78 0)
 				(length 3.81)
 				(name "VIN"
 					(effects
@@ -1042,10 +1582,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J4"
-			(at 7.62 0 0)
+		(property "Reference" "J"
+			(at 7.62 -11.43 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1054,9 +1594,10 @@
 			)
 		)
 		(property "Value" "Conn_01x10_UNO_Digital_2"
-			(at 7.62 -2.54 0)
+			(at 7.62 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1087,7 +1628,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x10"
-			(at 0 0 0)
+			(at 7.62 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1095,6 +1636,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "ki_keywords" "connector"
@@ -1121,8 +1663,8 @@
 		)
 		(symbol "Conn_01x10_UNO_Digital_2_1_1"
 			(rectangle
-				(start -1.27 12.7)
-				(end 6.35 -15.24)
+				(start -1.27 2.54)
+				(end 6.35 -25.4)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -1132,7 +1674,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 10.16 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "8"
 					(effects
@@ -1150,7 +1692,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 7.62 0)
+				(at -5.08 -2.54 0)
 				(length 3.81)
 				(name "9"
 					(effects
@@ -1168,7 +1710,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 5.08 0)
+				(at -5.08 -5.08 0)
 				(length 3.81)
 				(name "10"
 					(effects
@@ -1186,7 +1728,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 2.54 0)
+				(at -5.08 -7.62 0)
 				(length 3.81)
 				(name "11"
 					(effects
@@ -1204,7 +1746,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 -10.16 0)
 				(length 3.81)
 				(name "12"
 					(effects
@@ -1222,7 +1764,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -5.08 -12.7 0)
 				(length 3.81)
 				(name "13"
 					(effects
@@ -1240,7 +1782,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -5.08 0)
+				(at -5.08 -15.24 0)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -1258,7 +1800,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -7.62 0)
+				(at -5.08 -17.78 0)
 				(length 3.81)
 				(name "AREF"
 					(effects
@@ -1276,7 +1818,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -10.16 0)
+				(at -5.08 -20.32 0)
 				(length 3.81)
 				(name "SDA"
 					(effects
@@ -1294,7 +1836,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -12.7 0)
+				(at -5.08 -22.86 0)
 				(length 3.81)
 				(name "SCL"
 					(effects
@@ -1624,6 +2166,202 @@
 							(size 1.27 1.27)
 						)
 					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Pololu_2135"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "A"
+			(at 0 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2135"
+			(at 0 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Project_Footprints:Pololu_2135_Virtual"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pololu.com/product/2135"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Pololu_2135_1_1"
+			(rectangle
+				(start -15.24 12.7)
+				(end 15.24 -12.7)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -15.24 10.16) (xy -5.08 10.16) (xy -5.08 -10.16) (xy -15.24 -10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.24 10.16) (xy 5.08 10.16) (xy 5.08 -10.16) (xy 15.24 -10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Pololu_2990"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "A"
+			(at 0 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2990"
+			(at 0 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Project_Footprints:Pololu_2990_Virtual"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pololu.com/product/2990"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Pololu_2990_1_1"
+			(rectangle
+				(start -15.24 10.16)
+				(end 15.24 -10.16)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -15.24 7.62) (xy -5.08 7.62) (xy -5.08 -7.62) (xy -15.24 -7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.24 7.62) (xy 5.08 7.62) (xy 5.08 -7.62) (xy 15.24 -7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type dash)
+				)
+				(fill
+					(type none)
 				)
 			)
 		)

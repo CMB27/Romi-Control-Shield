@@ -5,223 +5,6 @@
 	(uuid "792cc2df-9313-464d-849e-41f7d0cc78ed")
 	(paper "USLetter")
 	(lib_symbols
-		(symbol "Device:D_Dual_CommonCathode_AAK_Parallel"
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Dual_CommonCathode_AAK_Parallel"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual diode, common cathode on pin 1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Dual_CommonCathode_AAK_Parallel_0_0"
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Dual_CommonCathode_AAK_Parallel_0_1"
-				(polyline
-					(pts
-						(xy -2.54 3.81) (xy 0 2.54) (xy -2.54 1.27) (xy -2.54 3.81) (xy -2.54 3.81) (xy -2.54 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy 0 -2.54) (xy -2.54 -3.81) (xy -2.54 -1.27) (xy -2.54 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy 1.27 -2.54) (xy 1.27 2.54) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Polyfuse"
 			(pin_numbers
 				(hide yes)
@@ -527,7 +310,345 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Q_PMOS_GDS"
+		(symbol "Diode:BAT54C"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0.635 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BAT54C"
+				(at -6.35 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 1.905 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
+				(at -2.032 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "dual schottky barrier diode, common cathode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "schottky diode common cathode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAT54C_0_1"
+				(polyline
+					(pts
+						(xy -3.175 -1.27) (xy -3.175 1.27) (xy -1.27 0) (xy -3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 1.27) (xy -1.905 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0) (xy 1.905 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.905 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.27) (xy -0.635 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.27) (xy 0.635 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.905 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.27) (xy 1.905 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -1.27) (xy 3.175 1.27) (xy 1.27 0) (xy 3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAT54C_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:Q_PMOS_GSD"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -548,7 +669,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_PMOS_GDS"
+			(property "Value" "Q_PMOS_GSD"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -581,7 +702,7 @@
 					)
 				)
 			)
-			(property "Description" "P-MOSFET transistor, gate/drain/source"
+			(property "Description" "P-MOSFET transistor, gate/source/drain"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -603,7 +724,7 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GDS_0_1"
+			(symbol "Q_PMOS_GSD_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -770,7 +891,7 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GDS_1_1"
+			(symbol "Q_PMOS_GSD_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -790,9 +911,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "D"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -808,9 +929,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1085,89 +1206,89 @@
 	)
 	(text "BT1 = ~4.8V"
 		(exclude_from_sim no)
-		(at 76.2 101.6 0)
+		(at 86.36 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "8dcfb1e6-8b08-4318-80bb-6d036b56e754")
 	)
 	(text "BT2 = ~7.2V"
 		(exclude_from_sim no)
-		(at 76.2 38.1 0)
+		(at 86.36 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "bd939dec-e28f-4acf-ac02-f9c0abde249c")
 	)
 	(junction
-		(at 139.7 50.8)
+		(at 165.1 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4719da2f-6165-4b89-9622-e3332057f31b")
 	)
 	(junction
-		(at 139.7 63.5)
+		(at 165.1 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "57df2e2d-6c96-4b1e-9bd8-72d0ed8f01ae")
 	)
 	(junction
-		(at 101.6 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60688f2b-cf45-45be-a49f-c6b468060017")
-	)
-	(junction
-		(at 114.3 114.3)
+		(at 139.7 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6b8c93b1-9f2d-4ea7-abcd-0f6c59b56537")
 	)
 	(junction
-		(at 139.7 114.3)
+		(at 165.1 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7243b583-e838-42d3-85a3-c2b609a9200b")
 	)
 	(junction
-		(at 101.6 63.5)
+		(at 127 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79ac1ee1-07e4-41dc-a82a-7a7c796216fb")
 	)
 	(junction
-		(at 114.3 50.8)
+		(at 127 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8aef2cec-5a64-474c-8cff-a886b868be84")
+	)
+	(junction
+		(at 139.7 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90f4c815-1823-4ecf-863d-cca845569467")
 	)
 	(junction
-		(at 114.3 127)
+		(at 139.7 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a317a09c-270a-4269-89d7-9daa478b9715")
 	)
 	(junction
-		(at 114.3 63.5)
+		(at 139.7 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8646435-0e02-4630-9f17-d8997e0fb1cb")
 	)
 	(junction
-		(at 139.7 127)
+		(at 165.1 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df5992d4-7852-44c7-bae2-7718df71e926")
 	)
 	(wire
 		(pts
-			(xy 127 63.5) (xy 127 58.42)
+			(xy 152.4 63.5) (xy 152.4 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1177,7 +1298,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 127) (xy 127 121.92)
+			(xy 152.4 114.3) (xy 152.4 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1187,7 +1308,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 127) (xy 114.3 127)
+			(xy 127 114.3) (xy 139.7 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1197,7 +1318,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 50.8) (xy 121.92 50.8)
+			(xy 139.7 50.8) (xy 147.32 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1207,7 +1328,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 60.96) (xy 114.3 63.5)
+			(xy 139.7 60.96) (xy 139.7 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1217,7 +1338,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 124.46) (xy 139.7 127)
+			(xy 165.1 111.76) (xy 165.1 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1227,7 +1348,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 50.8) (xy 139.7 50.8)
+			(xy 157.48 50.8) (xy 165.1 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1237,7 +1358,17 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 50.8) (xy 78.74 50.8)
+			(xy 101.6 63.5) (xy 127 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "156283e3-4cc5-4db4-b8dc-940a9d5c261a")
+	)
+	(wire
+		(pts
+			(xy 86.36 50.8) (xy 91.44 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1247,7 +1378,17 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 127) (xy 127 127)
+			(xy 106.68 114.3) (xy 101.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de81af2-500e-4c19-9eac-abbded632dec")
+	)
+	(wire
+		(pts
+			(xy 139.7 114.3) (xy 152.4 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1257,17 +1398,17 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 106.68) (xy 203.2 109.22)
+			(xy 101.6 114.3) (xy 101.6 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a3880a7-5738-4743-996f-8dac42125c0a")
+		(uuid "2d20857a-008c-4cfb-a9a3-3c9ea6d8476c")
 	)
 	(wire
 		(pts
-			(xy 114.3 114.3) (xy 114.3 116.84)
+			(xy 139.7 101.6) (xy 139.7 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1277,7 +1418,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 127) (xy 142.24 127)
+			(xy 165.1 114.3) (xy 167.64 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1287,7 +1428,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 63.5) (xy 114.3 63.5)
+			(xy 127 63.5) (xy 139.7 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1297,7 +1438,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 124.46) (xy 114.3 127)
+			(xy 139.7 111.76) (xy 139.7 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1307,7 +1448,17 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 63.5) (xy 139.7 66.04)
+			(xy 121.92 114.3) (xy 127 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d9870a3-016f-4588-b581-6f95125aaa3d")
+	)
+	(wire
+		(pts
+			(xy 165.1 63.5) (xy 165.1 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1317,7 +1468,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 114.3) (xy 114.3 114.3)
+			(xy 132.08 101.6) (xy 139.7 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1327,7 +1478,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 114.3) (xy 139.7 111.76)
+			(xy 165.1 101.6) (xy 165.1 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1337,7 +1488,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 127) (xy 139.7 129.54)
+			(xy 165.1 114.3) (xy 165.1 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1347,7 +1498,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 121.92) (xy 101.6 127)
+			(xy 127 109.22) (xy 127 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1357,7 +1508,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 50.8) (xy 114.3 53.34)
+			(xy 139.7 50.8) (xy 139.7 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1367,7 +1518,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 60.96) (xy 139.7 63.5)
+			(xy 165.1 60.96) (xy 165.1 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1377,17 +1528,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 93.98) (xy 205.74 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d8a07f8-5750-4ea4-a68c-07bb86a631d0")
-	)
-	(wire
-		(pts
-			(xy 101.6 58.42) (xy 101.6 63.5)
+			(xy 127 58.42) (xy 127 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1397,17 +1538,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 63.5) (xy 101.6 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "853ae61f-f764-4ed2-b34f-f0459d930397")
-	)
-	(wire
-		(pts
-			(xy 139.7 73.66) (xy 139.7 76.2)
+			(xy 165.1 73.66) (xy 165.1 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1417,7 +1548,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 50.8) (xy 139.7 53.34)
+			(xy 165.1 50.8) (xy 165.1 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1427,7 +1558,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 114.3) (xy 78.74 114.3)
+			(xy 86.36 101.6) (xy 91.44 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1437,7 +1568,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 114.3) (xy 139.7 116.84)
+			(xy 165.1 101.6) (xy 165.1 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1447,7 +1578,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 50.8) (xy 139.7 48.26)
+			(xy 165.1 50.8) (xy 165.1 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1457,7 +1588,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 50.8) (xy 96.52 50.8)
+			(xy 99.06 50.8) (xy 121.92 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1467,7 +1598,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 114.3) (xy 139.7 114.3)
+			(xy 157.48 101.6) (xy 165.1 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1477,17 +1608,17 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 93.98) (xy 200.66 96.52)
+			(xy 114.3 119.38) (xy 114.3 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d4839b4a-2e89-4e04-bf60-d9227c8bcaf4")
+		(uuid "c98195c6-4ef4-4af1-a6d0-3a05f5eb4730")
 	)
 	(wire
 		(pts
-			(xy 106.68 50.8) (xy 114.3 50.8)
+			(xy 132.08 50.8) (xy 139.7 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1497,7 +1628,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 114.3) (xy 121.92 114.3)
+			(xy 139.7 101.6) (xy 147.32 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1507,7 +1638,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 63.5) (xy 127 63.5)
+			(xy 139.7 63.5) (xy 152.4 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1517,7 +1648,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 137.16) (xy 139.7 139.7)
+			(xy 165.1 124.46) (xy 165.1 127)
 		)
 		(stroke
 			(width 0)
@@ -1527,7 +1658,17 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 114.3) (xy 96.52 114.3)
+			(xy 86.36 127) (xy 114.3 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5a508dd-3be8-4aa5-ad2a-83025637f1b7")
+	)
+	(wire
+		(pts
+			(xy 99.06 101.6) (xy 121.92 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1537,7 +1678,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 63.5) (xy 142.24 63.5)
+			(xy 165.1 63.5) (xy 167.64 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1545,59 +1686,9 @@
 		)
 		(uuid "ecd3708e-1e7d-47e7-b1f0-25ea46ebfff8")
 	)
-	(wire
-		(pts
-			(xy 99.06 127) (xy 101.6 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa4b869a-ec6e-4dad-b45a-80ddcc67f8ad")
-	)
-	(label "_~{GATE2}"
-		(at 99.06 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0df55de7-358c-4977-9fad-ef8501ce1403")
-	)
-	(label "_~{GATE1}"
-		(at 200.66 93.98 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1b44ba87-91ba-4da7-9ba8-f90aa8d88218")
-	)
-	(label "_~{GATE2}"
-		(at 205.74 93.98 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "64f65187-4913-4e73-a0ba-b2322b253f3a")
-	)
-	(label "_~{GATE1}"
-		(at 99.06 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dd462948-e87b-448a-add3-299cc5da6f37")
-	)
-	(hierarchical_label "BT1_IN"
+	(hierarchical_label "BT_VM"
 		(shape input)
-		(at 73.66 114.3 180)
+		(at 86.36 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1608,7 +1699,7 @@
 	)
 	(hierarchical_label "_VIN_SENS"
 		(shape output)
-		(at 142.24 63.5 0)
+		(at 167.64 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1617,9 +1708,9 @@
 		)
 		(uuid "a2a2ee85-559f-4b09-9eb3-de6ecf4888a8")
 	)
-	(hierarchical_label "BT2_IN"
+	(hierarchical_label "BT_VIN"
 		(shape input)
-		(at 73.66 50.8 180)
+		(at 86.36 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1630,7 +1721,7 @@
 	)
 	(hierarchical_label "~{PWR_EN}"
 		(shape input)
-		(at 203.2 109.22 270)
+		(at 86.36 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1641,7 +1732,7 @@
 	)
 	(hierarchical_label "_VM_SENS"
 		(shape output)
-		(at 142.24 127 0)
+		(at 167.64 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1652,7 +1743,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 120.65 0)
+		(at 165.1 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1663,7 +1754,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d856880-33e8-40fe-b4f8-ab4e2cba6653")
 		(property "Reference" "R9"
-			(at 142.24 119.3799 0)
+			(at 167.64 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1673,8 +1764,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 142.24 121.9199 0)
+		(property "Value" "20K"
+			(at 167.64 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1684,8 +1775,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 137.922 120.65 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 163.322 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1696,7 +1787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 120.65 0)
+			(at 165.1 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1707,7 +1798,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 139.7 120.65 0)
+			(at 165.1 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 165.1 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" ""
+			(at 165.1 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1733,8 +1846,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_PMOS_GDS")
-		(at 101.6 53.34 90)
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
+		(at 127 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1742,9 +1855,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1dd429c2-9fe5-4dc9-be03-5d11aa718c72")
-		(property "Reference" "Q3"
-			(at 101.6 44.45 90)
+		(fields_autoplaced yes)
+		(uuid "285a3410-1fd1-41a5-a515-0f036591c922")
+		(property "Reference" "Q1"
+			(at 127 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1753,8 +1867,8 @@
 				)
 			)
 		)
-		(property "Value" "Q_PMOS_GDS"
-			(at 101.6 46.99 90)
+		(property "Value" "SI2369BDS"
+			(at 127 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1763,8 +1877,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 99.06 48.26 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 124.46 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1774,8 +1888,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 101.6 53.34 0)
+		(property "Datasheet" "https://www.vishay.com/docs/77098/si2369bds.pdf"
+			(at 127 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1785,8 +1899,30 @@
 				)
 			)
 		)
-		(property "Description" "P-MOSFET transistor, gate/drain/source"
-			(at 101.6 53.34 0)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 127 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 127 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "SI2369BDS-T1-GE3"
+			(at 127 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1797,18 +1933,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "e83f4f45-a1bd-4293-831c-c755b22a7f7b")
+			(uuid "21d08428-0306-4a3d-92c7-6390822e486d")
 		)
 		(pin "2"
-			(uuid "b52129e7-3ebc-4196-9a82-25ea57b4b758")
+			(uuid "d4217072-ff48-4c6d-9d88-4e290a6d78c1")
 		)
 		(pin "3"
-			(uuid "851b4f63-d64e-4078-84eb-8c1a6b25f482")
+			(uuid "a9cfde73-21a3-463b-b569-087a2acd8683")
 		)
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "Q3")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -1816,7 +1952,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 139.7 111.76 0)
+		(at 165.1 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1827,7 +1963,7 @@
 		(fields_autoplaced yes)
 		(uuid "292d1b37-d411-4e01-a54d-c7f0b3dada23")
 		(property "Reference" "#PWR04"
-			(at 139.7 115.57 0)
+			(at 165.1 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1838,7 +1974,7 @@
 			)
 		)
 		(property "Value" "VM"
-			(at 139.7 106.68 0)
+			(at 165.1 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1848,7 +1984,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 111.76 0)
+			(at 165.1 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1859,7 +1995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 111.76 0)
+			(at 165.1 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1870,7 +2006,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 139.7 111.76 0)
+			(at 165.1 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1894,7 +2030,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 76.2 0)
+		(at 165.1 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1905,7 +2041,7 @@
 		(fields_autoplaced yes)
 		(uuid "324a6710-7cca-4aff-b030-1351776dfb0a")
 		(property "Reference" "#PWR015"
-			(at 139.7 82.55 0)
+			(at 165.1 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1916,7 +2052,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 81.28 0)
+			(at 165.1 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1926,7 +2062,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 76.2 0)
+			(at 165.1 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1937,7 +2073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 76.2 0)
+			(at 165.1 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1948,7 +2084,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 76.2 0)
+			(at 165.1 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1972,7 +2108,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 120.65 0)
+		(at 139.7 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1983,7 +2119,7 @@
 		(fields_autoplaced yes)
 		(uuid "5775f8b5-78de-4a5c-bf8f-3b7af65d7967")
 		(property "Reference" "R1"
-			(at 116.84 119.3799 0)
+			(at 142.24 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1994,7 +2130,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 116.84 121.9199 0)
+			(at 142.24 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2004,8 +2140,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 112.522 120.65 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 137.922 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2016,7 +2152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 120.65 0)
+			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2027,7 +2163,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 120.65 0)
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" ""
+			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2053,91 +2211,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_PMOS_GDS")
-		(at 127 53.34 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59c5a9a1-f627-4863-a0b5-caaa17675aff")
-		(property "Reference" "Q4"
-			(at 127 44.45 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Q_PMOS_GDS"
-			(at 127 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "P-MOSFET transistor, gate/drain/source"
-			(at 127 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64d85640-c104-47e3-8ca1-bd494f945a29")
-		)
-		(pin "2"
-			(uuid "b965e0cf-9f97-4f24-afff-451ad4deaa01")
-		)
-		(pin "3"
-			(uuid "944961c1-d8f6-48c4-a605-ab8e0dfb8032")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "Q4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VBUS")
-		(at 139.7 48.26 0)
+		(at 165.1 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2148,7 +2223,7 @@
 		(fields_autoplaced yes)
 		(uuid "634ae8e2-8063-45ea-b6f6-5b2afe4fc3c7")
 		(property "Reference" "#PWR05"
-			(at 139.7 52.07 0)
+			(at 165.1 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2159,7 +2234,7 @@
 			)
 		)
 		(property "Value" "VIN"
-			(at 139.7 43.18 0)
+			(at 165.1 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2169,7 +2244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 48.26 0)
+			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2180,7 +2255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 48.26 0)
+			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2191,7 +2266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 139.7 48.26 0)
+			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2214,91 +2289,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_PMOS_GDS")
-		(at 101.6 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "658eedff-721f-48b0-8dd2-f751d445c9cf")
-		(property "Reference" "Q1"
-			(at 101.6 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Q_PMOS_GDS"
-			(at 101.6 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "P-MOSFET transistor, gate/drain/source"
-			(at 101.6 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c82075c4-bf71-4a70-becc-2d9eccebfd14")
-		)
-		(pin "2"
-			(uuid "2a1313a4-96df-4185-9b9b-43ac0e8825c8")
-		)
-		(pin "3"
-			(uuid "3ed26685-96d0-4c0a-9c87-99beee1026d3")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 82.55 50.8 90)
+		(at 95.25 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2309,7 +2301,7 @@
 		(fields_autoplaced yes)
 		(uuid "65deecf9-9d06-4aba-92eb-83e4acd97096")
 		(property "Reference" "F2"
-			(at 82.55 44.45 90)
+			(at 95.25 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2318,8 +2310,8 @@
 				)
 			)
 		)
-		(property "Value" "2.5A"
-			(at 82.55 46.99 90)
+		(property "Value" "2.6A"
+			(at 95.25 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2328,8 +2320,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 87.63 49.53 0)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2340,8 +2332,8 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
-			(at 82.55 50.8 0)
+		(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0zcg-series.pdf"
+			(at 95.25 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2352,7 +2344,29 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 82.55 50.8 0)
+			(at 95.25 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bel Fuse Inc."
+			(at 95.25 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "0ZCG0260BF2B"
+			(at 95.25 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2378,8 +2392,113 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
+		(at 152.4 53.34 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b4b7456-2934-4eb3-a693-1bb2766f00db")
+		(property "Reference" "Q4"
+			(at 152.4 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SI2369BDS"
+			(at 152.4 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 154.94 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/77098/si2369bds.pdf"
+			(at 152.4 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 152.4 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 152.4 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "SI2369BDS-T1-GE3"
+			(at 152.4 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "680b5996-50d6-4136-8240-caa91221e0b2")
+		)
+		(pin "2"
+			(uuid "58fa99fc-10c0-4f7a-a8e8-58a1c85250fd")
+		)
+		(pin "3"
+			(uuid "1efdb063-b19b-4a5a-b6e5-6b5863d7d60a")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 139.7 139.7 0)
+		(at 165.1 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2390,7 +2509,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c94cd02-81f6-4328-8869-c4177b77ba62")
 		(property "Reference" "#PWR016"
-			(at 139.7 146.05 0)
+			(at 165.1 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2401,7 +2520,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 144.78 0)
+			(at 165.1 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2411,7 +2530,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 139.7 0)
+			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2422,7 +2541,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 139.7 0)
+			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2433,7 +2552,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 139.7 0)
+			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2457,7 +2576,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 133.35 0)
+		(at 165.1 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2468,7 +2587,7 @@
 		(fields_autoplaced yes)
 		(uuid "9232a82f-4373-4bbb-b8d2-2727158f1dd4")
 		(property "Reference" "R10"
-			(at 142.24 132.0799 0)
+			(at 167.64 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2478,8 +2597,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 142.24 134.6199 0)
+		(property "Value" "10K"
+			(at 167.64 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2489,8 +2608,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 137.922 133.35 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 163.322 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2501,7 +2620,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 133.35 0)
+			(at 165.1 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2512,7 +2631,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 139.7 133.35 0)
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 165.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" ""
+			(at 165.1 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2538,8 +2679,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Dual_CommonCathode_AAK_Parallel")
-		(at 203.2 101.6 90)
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
+		(at 152.4 104.14 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2548,33 +2689,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9c422a26-0f4c-437b-9a3e-64468d802034")
-		(property "Reference" "D1"
-			(at 198.12 100.2664 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D_Dual_CommonCathode_AAK_Parallel"
-			(at 198.12 102.8064 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 102.87 0)
-			(hide yes)
+		(uuid "a662b257-80ca-4ec5-8e8a-bd1c474d6927")
+		(property "Reference" "Q2"
+			(at 152.4 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2583,8 +2700,18 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 203.2 102.87 0)
+		(property "Value" "SI2369BDS"
+			(at 152.4 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2594,8 +2721,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual diode, common cathode on pin 1"
-			(at 203.2 101.6 0)
+		(property "Datasheet" "https://www.vishay.com/docs/77098/si2369bds.pdf"
+			(at 152.4 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2605,14 +2732,153 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "2275647c-76bf-4a18-a34c-a8c2e5121972")
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 152.4 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "3"
-			(uuid "8cfa00b9-b29f-429e-b9e0-98eb4450d16a")
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 152.4 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "SI2369BDS-T1-GE3"
+			(at 152.4 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "9a9a64fd-ddaa-402a-8c56-74abf5cd90ed")
+			(uuid "919dab2e-c2e8-41b3-bbe7-71c817cafa7d")
+		)
+		(pin "2"
+			(uuid "e1b96bd5-b3c0-4124-aa15-d99002ba7155")
+		)
+		(pin "3"
+			(uuid "9cdd4fef-411d-47f6-8cde-79f408b47346")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54C")
+		(at 114.3 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9d7166e-5c9b-43c0-b059-2d6aadc5051a")
+		(property "Reference" "D1"
+			(at 114.3 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54C"
+			(at 114.3 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 116.205 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
+			(at 112.268 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "dual schottky barrier diode, common cathode"
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "BAT54CLT1G"
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "175a8511-dc0d-455c-a8a4-030f504c01bf")
+		)
+		(pin "1"
+			(uuid "1d60774d-e49d-4358-871a-2fbe5fa86961")
+		)
+		(pin "2"
+			(uuid "05247d2c-9258-4d8d-a3a6-f2b9305cd3ad")
 		)
 		(instances
 			(project "Romi-Control-Shield"
@@ -2624,9 +2890,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_PMOS_GDS")
-		(at 127 116.84 270)
-		(mirror x)
+		(lib_id "Device:R")
+		(at 165.1 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2634,29 +2899,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bcf0fde8-b8cb-4deb-b738-d7a7510ef512")
-		(property "Reference" "Q2"
-			(at 127 107.95 90)
+		(fields_autoplaced yes)
+		(uuid "d3fe57c5-3da1-4f98-9424-c7c4fb406514")
+		(property "Reference" "R7"
+			(at 167.64 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Q_PMOS_GDS"
-			(at 127 110.49 90)
+		(property "Value" "20K"
+			(at 167.64 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 129.54 111.76 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 163.322 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2667,7 +2935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 116.84 0)
+			(at 165.1 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2677,8 +2945,133 @@
 				)
 			)
 		)
-		(property "Description" "P-MOSFET transistor, gate/drain/source"
-			(at 127 116.84 0)
+		(property "Description" "Resistor"
+			(at 165.1 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 165.1 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" ""
+			(at 165.1 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f7363522-ec8b-4a3f-a145-aa66de0cd9c9")
+		)
+		(pin "1"
+			(uuid "d85650e0-a468-46c3-bc35-1811ec0fed6d")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 95.25 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd1f9f75-6d8d-45a3-8afc-b5a88a253374")
+		(property "Reference" "F1"
+			(at 95.25 95.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.6A"
+			(at 95.25 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+			(at 100.33 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0zcg-series.pdf"
+			(at 95.25 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 95.25 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bel Fuse Inc."
+			(at 95.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "0ZCG0260BF2B"
+			(at 95.25 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2689,18 +3082,119 @@
 			)
 		)
 		(pin "1"
-			(uuid "2508edd9-73a8-4992-9a60-709e84998cbf")
+			(uuid "cf89b0b1-390c-4afe-a656-b4cba32eaab5")
 		)
 		(pin "2"
-			(uuid "99ac3e76-56ef-4fdf-b2bf-32d69e7d156f")
-		)
-		(pin "3"
-			(uuid "5a8b13f5-378c-45e9-9f3e-af0011ba29dd")
+			(uuid "3f8d0b42-92b0-4ec0-bb73-d9200ef13485")
 		)
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "Q2")
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 165.1 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5a21676-d1d1-47b3-a974-ea0d4e18e5aa")
+		(property "Reference" "R8"
+			(at 167.64 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 167.64 71.1199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 163.322 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" ""
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e121220-b929-4dfb-aaea-dbadfb0211c7")
+		)
+		(pin "1"
+			(uuid "cdd34446-9dfd-4c2e-96c3-3de9dac8f07d")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -2717,8 +3211,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d3fe57c5-3da1-4f98-9424-c7c4fb406514")
-		(property "Reference" "R7"
+		(uuid "e74049d6-3648-4ed6-8e03-53c305c067ee")
+		(property "Reference" "R2"
 			(at 142.24 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2729,7 +3223,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100K"
 			(at 142.24 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2740,7 +3234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 137.922 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -2773,67 +3267,8 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "f7363522-ec8b-4a3f-a145-aa66de0cd9c9")
-		)
-		(pin "1"
-			(uuid "d85650e0-a468-46c3-bc35-1811ec0fed6d")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 82.55 114.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dd1f9f75-6d8d-45a3-8afc-b5a88a253374")
-		(property "Reference" "F1"
-			(at 82.55 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.5A"
-			(at 82.55 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 114.3 0)
+		(property "Manufacturer" ""
+			(at 139.7 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2843,172 +3278,8 @@
 				)
 			)
 		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 82.55 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf89b0b1-390c-4afe-a656-b4cba32eaab5")
-		)
-		(pin "2"
-			(uuid "3f8d0b42-92b0-4ec0-bb73-d9200ef13485")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 139.7 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e5a21676-d1d1-47b3-a974-ea0d4e18e5aa")
-		(property "Reference" "R8"
-			(at 142.24 68.5799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 142.24 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.922 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 139.7 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1e121220-b929-4dfb-aaea-dbadfb0211c7")
-		)
-		(pin "1"
-			(uuid "cdd34446-9dfd-4c2e-96c3-3de9dac8f07d")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 114.3 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e74049d6-3648-4ed6-8e03-53c305c067ee")
-		(property "Reference" "R2"
-			(at 116.84 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100K"
-			(at 116.84 58.4199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 112.522 57.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 114.3 57.15 0)
+		(property "Mfg. Part Number" ""
+			(at 139.7 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,6 +3299,110 @@
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
+		(at 127 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee3e6cc2-ae96-4e68-aa0f-fb8377dca7c0")
+		(property "Reference" "Q3"
+			(at 127 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SI2369BDS"
+			(at 127 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 124.46 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/77098/si2369bds.pdf"
+			(at 127 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 127 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 127 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg. Part Number" "SI2369BDS-T1-GE3"
+			(at 127 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb70ad5c-2482-426e-8f7b-afca206e5783")
+		)
+		(pin "2"
+			(uuid "aa63994a-8034-4610-a853-00b2c72b7821")
+		)
+		(pin "3"
+			(uuid "f0f84af5-0ec9-42e0-ad98-11e9d142982d")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
+					(reference "Q3")
 					(unit 1)
 				)
 			)

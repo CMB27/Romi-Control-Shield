@@ -1,0 +1,129 @@
+(footprint "Pololu_2990_Virtual"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DRV8838 Single Brushed DC Motor Driver Carrier")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e5597da7-a94d-4bc0-92b2-3535191c35f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2990"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c9a227ea-ecd4-4472-8745-148fb42f89cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.pololu.com/product/2990"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a5e2c24-0034-448f-ab7e-5d6a8b2cc428")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "DRV8838 Single Brushed DC Motor Driver Carrier"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf6e5d98-72d9-40dd-9d5b-f1d9128a4acb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.54 -6.35)
+		(end -2.54 6.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "9b3b8277-4176-42b1-b065-aabb3cffeca6")
+	)
+	(fp_line
+		(start 2.54 -6.35)
+		(end 2.54 6.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "aecf9725-d916-4a36-8e10-9e227d5d17dc")
+	)
+	(fp_rect
+		(start -5.08 -6.35)
+		(end 5.08 6.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "User.2")
+		(uuid "f396480d-9073-4a0b-8151-0f6980451b0f")
+	)
+	(point
+		(at -3.81 -5.08)
+		(size 1)
+		(layer "Dwgs.User")
+		(uuid "d9a4dea5-7e4a-4102-83ff-f066741fa593")
+	)
+	(point
+		(at -3.81 0)
+		(size 1)
+		(layer "Dwgs.User")
+		(uuid "2159e592-87a5-40dc-9948-f9bd2b0c2d5b")
+	)
+	(point
+		(at -3.81 5.08)
+		(size 1)
+		(layer "Dwgs.User")
+		(uuid "2864dd87-d078-4737-a6ab-b3fa51c2fee7")
+	)
+	(point
+		(at 3.81 -5.08)
+		(size 1)
+		(layer "Dwgs.User")
+		(uuid "5abc6031-bcd4-4610-9084-d2d428b9154a")
+	)
+	(point
+		(at 3.81 0)
+		(size 1)
+		(layer "Dwgs.User")
+		(uuid "fbe2f560-e0f6-43f7-8b74-5c3669b1d8ec")
+	)
+	(point
+		(at 3.81 5.08)
+		(size 1)
+		(layer "Dwgs.User")
+		(uuid "96d94c9e-50f0-403c-8881-d27487820f26")
+	)
+	(embedded_fonts no)
+)
