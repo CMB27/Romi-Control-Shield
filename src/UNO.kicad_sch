@@ -2185,7 +2185,7 @@
 	)
 	(hierarchical_label "_ELA"
 		(shape input)
-		(at 86.36 76.2 180)
+		(at 86.36 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2339,7 +2339,7 @@
 	)
 	(hierarchical_label "_ELB"
 		(shape input)
-		(at 86.36 73.66 180)
+		(at 86.36 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
