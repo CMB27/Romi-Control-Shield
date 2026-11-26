@@ -2537,7 +2537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c25c0e9-1c88-4adc-a1b3-52a112d2117b")
-		(property "Reference" "J6"
+		(property "Reference" "J9"
 			(at 127 74.93 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2636,7 +2636,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "J6")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -2811,7 +2811,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4761f640-ee5d-4fed-b293-a20b3b642493")
-		(property "Reference" "A3"
+		(property "Reference" "A1"
 			(at 139.7 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +2867,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "A3")
+					(reference "A1")
 					(unit 1)
 				)
 			)
@@ -2885,7 +2885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62855891-e242-49cb-b77a-2db309b69afe")
-		(property "Reference" "J5"
+		(property "Reference" "J8"
 			(at 127 97.79 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2990,7 +2990,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "J5")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -3086,7 +3086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c6bda0b-6800-45f4-89df-8358fee1e052")
-		(property "Reference" "J3"
+		(property "Reference" "J6"
 			(at 152.4 77.47 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3190,7 +3190,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "J3")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -3208,7 +3208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c43cd53e-c571-4bb0-9d53-e12143d1e95e")
-		(property "Reference" "J4"
+		(property "Reference" "J7"
 			(at 152.4 105.41 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3318,7 +3318,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "J4")
+					(reference "J7")
 					(unit 1)
 				)
 			)
