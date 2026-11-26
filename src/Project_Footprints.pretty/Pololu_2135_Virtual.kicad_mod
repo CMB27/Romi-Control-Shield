@@ -9,7 +9,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "e5ec4384-96ab-40f4-91b1-9bd23f7fbbb6")
+		(uuid "5d9839d6-688c-4c86-8093-8af09be5a8b8")
 		(effects
 			(font
 				(size 1 1)
@@ -22,7 +22,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "38eb8903-966e-4f43-a8d6-4f534404b28e")
+		(uuid "c303a989-5b76-43c3-905f-f4e765759b2e")
 		(effects
 			(font
 				(size 1 1)
@@ -35,7 +35,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "59193e57-ba67-45b3-92e0-0d0c9e8cede3")
+		(uuid "74a8b851-d417-40b4-bf34-0c4ab152a32c")
 		(effects
 			(font
 				(size 1 1)
@@ -48,7 +48,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e11150e3-8a32-437d-8471-ebc6180f6714")
+		(uuid "cf54fe64-4cc1-4414-a346-fa1b6925de04")
 		(effects
 			(font
 				(size 1 1)
@@ -66,7 +66,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "0afb130b-d06c-403b-b0cc-aeab33648c8b")
+		(uuid "b4493338-e430-4c34-bdb7-32ab699598f3")
 	)
 	(fp_line
 		(start 2.54 -8.89)
@@ -76,7 +76,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "ed990d49-e254-456e-a4bb-2122abf20004")
+		(uuid "35f1b99a-c872-4a01-a916-eb2025583f05")
 	)
 	(fp_rect
 		(start -5.08 -8.89)
@@ -87,43 +87,76 @@
 		)
 		(fill no)
 		(layer "User.2")
-		(uuid "c8f717c9-5d3b-4934-8016-c9501c488c5d")
+		(uuid "d4196ef7-1a4c-41b7-8072-d273633c7a72")
 	)
 	(point
 		(at -3.81 -7.62)
 		(size 1)
 		(layer "Dwgs.User")
-		(uuid "0a4e57b2-484f-4538-9ee8-c12503b5b95c")
+		(uuid "c0cb720d-bc5a-4ad9-aff6-13f7d354a1d6")
 	)
 	(point
 		(at -3.81 0)
 		(size 1)
 		(layer "Dwgs.User")
-		(uuid "16b47fb0-5205-4572-a04d-70d4655f2199")
+		(uuid "6709b350-239a-48e7-a58e-1ddc78a1ed7d")
 	)
 	(point
 		(at -3.81 7.62)
 		(size 1)
 		(layer "Dwgs.User")
-		(uuid "bc6ef376-5671-4872-a63f-1fc3eeb05626")
+		(uuid "5bd70210-1385-47d6-b6a9-29c5e566f131")
 	)
 	(point
 		(at 3.81 -7.62)
 		(size 1)
 		(layer "Dwgs.User")
-		(uuid "6ab0171f-907c-412b-a0f3-2a3519512ea9")
+		(uuid "a0bba41d-cc21-468a-8d99-7e9e0d71a695")
 	)
 	(point
 		(at 3.81 0)
 		(size 1)
 		(layer "Dwgs.User")
-		(uuid "503fd8dc-b39d-49ec-8532-c7a6b4e3494c")
+		(uuid "4ac15f7b-930e-4a2f-b1bb-463a521baba6")
 	)
 	(point
 		(at 3.81 7.62)
 		(size 1)
 		(layer "Dwgs.User")
-		(uuid "4b303759-5c8b-4ada-b6ea-0419ab247226")
+		(uuid "939c0e91-8702-49d5-afc0-268448e20cb9")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x07_P2.54mm_Vertical.step"
+		(offset
+			(xyz -3.81 7.62 11)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x07_P2.54mm_Vertical.step"
+		(offset
+			(xyz 3.81 7.62 11)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
+	(model "${KIPRJMOD}/Project_3DModels.3dshapes/Pololu_2135.step"
+		(offset
+			(xyz 5.08 -8.89 12.016)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
 )

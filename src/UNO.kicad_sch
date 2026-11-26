@@ -1851,6 +1851,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 106.68) (xy 170.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "213b9202-1650-4234-8a67-a8bb2c88aaf9")
+	)
+	(wire
+		(pts
 			(xy 165.1 99.06) (xy 170.18 99.06)
 		)
 		(stroke
@@ -2281,6 +2291,17 @@
 			(justify left)
 		)
 		(uuid "741eb7b3-e868-4780-afbc-bf3d6c9bab35")
+	)
+	(hierarchical_label "LED"
+		(shape output)
+		(at 170.18 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d947540-43f4-422a-96c1-299398916d9c")
 	)
 	(hierarchical_label "_DIRL"
 		(shape output)
