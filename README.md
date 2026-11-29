@@ -1,6 +1,16 @@
-# Romi-Control-Shield
+# Romi Control Shield
 
+![Circuit Board Top View](extras/Romi-Control-Shield_Front.png)
 
+> [!WARNING]
+> This design is currently a work in progress.
+
+This is an Arduino-type shield for use with the Pololu Romi chassis.
+It connects an Arduino board to the batteries, encoders, and motor driver without wires and adds interfaces for an RC receiver, laser scanner, and I2C.
+It also connects the motor driver to the motors and batteries.
+
+> [!NOTE]
+> The remainder of this document are my development notes and may or may not be coherent.
 
 
 ## Interfaces
