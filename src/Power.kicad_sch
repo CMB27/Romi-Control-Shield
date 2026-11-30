@@ -2312,7 +2312,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10075bc8-9c9a-45a7-bc39-cb19e5d0b287")
-		(property "Reference" "D6"
+		(property "Reference" "D7"
 			(at 193.04 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2398,7 +2398,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "D6")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -2494,7 +2494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d856880-33e8-40fe-b4f8-ab4e2cba6653")
-		(property "Reference" "R21"
+		(property "Reference" "R22"
 			(at 218.44 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2580,7 +2580,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R21")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -2859,7 +2859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54ccb004-3148-478e-a470-c71fae5e0815")
-		(property "Reference" "R23"
+		(property "Reference" "R24"
 			(at 142.24 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2945,7 +2945,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R23")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -2963,7 +2963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5775f8b5-78de-4a5c-bf8f-3b7af65d7967")
-		(property "Reference" "R24"
+		(property "Reference" "R25"
 			(at 154.94 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3049,7 +3049,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R24")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -3431,7 +3431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9232a82f-4373-4bbb-b8d2-2727158f1dd4")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 218.44 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3517,7 +3517,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -3535,7 +3535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9dd00869-0b06-409e-bb1d-ab716a847fbd")
-		(property "Reference" "D4"
+		(property "Reference" "D5"
 			(at 167.64 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,7 +3599,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "D4")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -3722,7 +3722,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9d7166e-5c9b-43c0-b059-2d6aadc5051a")
-		(property "Reference" "D3"
+		(property "Reference" "D4"
 			(at 127 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3811,7 +3811,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "D3")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -3907,7 +3907,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c09da1c6-d5b3-4957-8cd9-b6d7df81ae93")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 167.64 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,7 +3971,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -4093,7 +4093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3fe57c5-3da1-4f98-9424-c7c4fb406514")
-		(property "Reference" "R22"
+		(property "Reference" "R23"
 			(at 193.04 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4179,7 +4179,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R22")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -4300,7 +4300,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5a21676-d1d1-47b3-a974-ea0d4e18e5aa")
-		(property "Reference" "R6"
+		(property "Reference" "R7"
 			(at 193.04 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4386,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R6")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -4404,7 +4404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e74049d6-3648-4ed6-8e03-53c305c067ee")
-		(property "Reference" "R26"
+		(property "Reference" "R27"
 			(at 154.94 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +4490,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R26")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -4612,7 +4612,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f894e258-db23-4459-884b-05c37d75a6f1")
-		(property "Reference" "R25"
+		(property "Reference" "R26"
 			(at 142.24 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4698,7 +4698,7 @@
 		(instances
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/9346b64a-0f8b-4fc0-8e1b-8b37161f6978"
-					(reference "R25")
+					(reference "R26")
 					(unit 1)
 				)
 			)
