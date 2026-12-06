@@ -1254,145 +1254,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1809,6 +1670,10 @@
 		(at 114.3 68.58)
 		(uuid "b3310b90-1d99-4181-80ec-91f9428449a3")
 	)
+	(no_connect
+		(at 114.3 96.52)
+		(uuid "dd7e4bc5-0f22-4d85-82c9-9fb52ef93c3d")
+	)
 	(wire
 		(pts
 			(xy 165.1 101.6) (xy 170.18 101.6)
@@ -1831,7 +1696,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 76.2) (xy 114.3 76.2)
+			(xy 93.98 76.2) (xy 114.3 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1911,7 +1776,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 66.04) (xy 88.9 104.14)
+			(xy 96.52 66.04) (xy 96.52 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1921,7 +1786,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 66.04) (xy 96.52 99.06)
+			(xy 104.14 66.04) (xy 104.14 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1941,7 +1806,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 81.28) (xy 114.3 81.28)
+			(xy 93.98 81.28) (xy 114.3 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1951,7 +1816,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 99.06) (xy 114.3 99.06)
+			(xy 104.14 99.06) (xy 114.3 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1971,7 +1836,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 73.66) (xy 114.3 73.66)
+			(xy 93.98 73.66) (xy 114.3 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2021,16 +1886,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 66.04) (xy 104.14 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3d40064-2b4a-4b5f-909f-fb475549e047")
-	)
-	(wire
-		(pts
 			(xy 165.1 93.98) (xy 170.18 93.98)
 		)
 		(stroke
@@ -2041,7 +1896,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 104.14) (xy 114.3 104.14)
+			(xy 96.52 104.14) (xy 114.3 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2071,7 +1926,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 101.6) (xy 86.36 101.6)
+			(xy 114.3 101.6) (xy 93.98 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2091,17 +1946,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 96.52) (xy 114.3 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e123ad03-3210-41e3-bd95-a87934f508d5")
-	)
-	(wire
-		(pts
-			(xy 86.36 78.74) (xy 114.3 78.74)
+			(xy 93.98 78.74) (xy 114.3 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2195,7 +2040,7 @@
 	)
 	(hierarchical_label "_ELA"
 		(shape input)
-		(at 86.36 73.66 180)
+		(at 93.98 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2228,7 +2073,7 @@
 	)
 	(hierarchical_label "~{RST}"
 		(shape input)
-		(at 86.36 101.6 180)
+		(at 93.98 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2261,7 +2106,7 @@
 	)
 	(hierarchical_label "_VM_SENS"
 		(shape input)
-		(at 86.36 78.74 180)
+		(at 93.98 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2316,7 +2161,7 @@
 	)
 	(hierarchical_label "_VIN_SENS"
 		(shape input)
-		(at 86.36 81.28 180)
+		(at 93.98 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2360,7 +2205,7 @@
 	)
 	(hierarchical_label "_ELB"
 		(shape input)
-		(at 86.36 76.2 180)
+		(at 93.98 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2371,7 +2216,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 88.9 66.04 0)
+		(at 96.52 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2382,84 +2227,6 @@
 		(fields_autoplaced yes)
 		(uuid "1756403c-bb44-4158-bdd0-d2bcfb5d2d0c")
 		(property "Reference" "#PWR018"
-			(at 88.9 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 88.9 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 88.9 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b6fa971-74e6-4976-9830-681aebda7fc1")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 96.52 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2095a3e7-a689-4f92-9414-500477c55182")
-		(property "Reference" "#PWR020"
 			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2470,7 +2237,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "VCC"
 			(at 96.52 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2502,8 +2269,86 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 96.52 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b6fa971-74e6-4976-9830-681aebda7fc1")
+		)
+		(instances
+			(project "Romi-Control-Shield"
+				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 104.14 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2095a3e7-a689-4f92-9414-500477c55182")
+		(property "Reference" "#PWR020"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 104.14 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 104.14 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2637,84 +2482,6 @@
 			(project "Romi-Control-Shield"
 				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
 					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 104.14 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2dc63605-ee6c-44a7-b7aa-f7d5884381ad")
-		(property "Reference" "#PWR019"
-			(at 104.14 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 104.14 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 104.14 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b17e4658-6e80-40ca-ab96-ff4a4165a241")
-		)
-		(instances
-			(project "Romi-Control-Shield"
-				(path "/d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5/13f03e57-82b1-4b64-84d0-089afa55dce4"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)

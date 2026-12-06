@@ -551,7 +551,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Romi-Control-Shield.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -728,7 +728,7 @@
         "uuid": "d3f06791-7cf6-47cc-8c24-5fbdfc8ec3c5"
       }
     ],
-    "used_designators": "#PWR1-42,A1-4,BT1-2,C1-2,D1-7,F1-2,J1-15,JP1-3,Q1-10,R1-27,SW1-4,TP1,U1-4",
+    "used_designators": "#PWR1-44,A1-4,BT1-2,C1-3,D1-9,F1-2,J1-15,JP1-3,Q1-10,R1-27,SW1-4,TP1,U1-4",
     "variants": []
   },
   "sheets": [

@@ -3760,6 +3760,17 @@
 				)
 			)
 		)
+		(property "Label" "CHARGE"
+			(at 40.64 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "565b9dce-b5a9-4189-bcc3-177995871b1d")
 		)
@@ -3853,6 +3864,17 @@
 			)
 		)
 		(property "Mfg. Part Number" "PTS810SJK250SMTR LFS"
+			(at 88.9 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "RESET"
 			(at 88.9 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4830,6 +4852,28 @@
 				)
 			)
 		)
+		(property "Label1" "BT1+"
+			(at 63.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label2" "BT1-"
+			(at 63.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "28ab1de5-a339-4643-aef6-49f30cd79d7c")
 		)
@@ -4924,6 +4968,28 @@
 			)
 		)
 		(property "Mfg. Part Number" "EG1215AA"
+			(at 88.9 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label1" "POWER"
+			(at 88.9 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label2" "OFF<->ON"
 			(at 88.9 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5310,6 +5376,28 @@
 				)
 			)
 		)
+		(property "Label1" "USER"
+			(at 88.9 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label2" "OFF<->ON"
+			(at 88.9 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aa5b788b-dcdc-4d60-b37e-11a0558f24ef")
 		)
@@ -5440,6 +5528,28 @@
 			)
 		)
 		(property "Mfg. Part Number" ""
+			(at 63.5 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label1" "BT2+"
+			(at 63.5 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label2" "BT2-"
 			(at 63.5 48.26 0)
 			(hide yes)
 			(show_name no)
