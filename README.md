@@ -12,6 +12,19 @@ It also connects the motor driver to the motors and batteries.
 > [!NOTE]
 > The remainder of this document are my development notes and may or may not be coherent.
 
+``` mermaid
+graph LR
+  BATT[Battery] --> UNO
+  EL[Left Encoder] --> UNO
+  ER[Right Encoder] --> UNO
+  LS[LiDAR] --> UNO
+  IMU --> UNO
+  RC[RC Receiver] --> UNO
+  UNO --> MD[Motor Driver]
+  MD --> ML[Left Motor]
+  MD --> MR[Right Motor]
+
+```
 
 ## Interfaces
 
